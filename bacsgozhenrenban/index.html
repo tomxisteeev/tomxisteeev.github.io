@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>csgo真人版_真人射击体验_csgo真人版战术俱乐部</title>
+<meta name="description" content="csgo真人版战术俱乐部提供真人CSGO风格射击体验、战术训练、团队对抗与主题场景，预约体验csgo真人版，感受真实枪械手感与专业教练陪练。">
+<meta name="keywords" content="csgo真人版,真人射击体验,csgo真人版战术俱乐部,真人CSGO,战术训练">
+<meta name="author" content="csgo真人版战术俱乐部">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.csgo-real.example/">
+<meta property="og:title" content="csgo真人版_真人射击体验_csgo真人版战术俱乐部">
+<meta property="og:description" content="csgo真人版战术俱乐部提供真人CSGO风格射击体验、战术训练、团队对抗与主题场景。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "csgo真人版战术俱乐部",
+  "description": "提供真人CSGO风格射击体验、战术训练与团队对抗的线下战术俱乐部。",
+  "url": "https://www.csgo-real.example/",
+  "telephone": "400-820-1947",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "虹桥战术运动中心 B2",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Tu-Su 10:00-23:00",
+  "priceRange": "¥99-¥599",
+  "sameAs": ["https://www.csgo-real.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#f26b1d;
+  --brand-deep:#c94a09;
+  --brand-soft:#ffe6d4;
+  --ink:#16192a;
+  --ink-2:#3a4057;
+  --muted:#6b7288;
+  --line:#e4e7f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --ok:#1f9d78;
+  --shadow:0 10px 30px rgba(22,25,42,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.3rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul{margin:0;padding-left:1.1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.28em .9em;border-radius:999px;font-weight:700;
+}
+.section-head p{font-size:1.02rem}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#ff9b52);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-links a.active{color:var(--brand-deep);background:var(--brand-soft)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;font-weight:700;font-size:.93rem;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(242,107,29,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.burger{
+  display:none;width:2.7rem;height:2.4rem;border-radius:10px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:.28rem;padding:0;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1000px 520px at 82% -10%,#ffd9be 0%,transparent 60%),
+             linear-gradient(160deg,#181c2e 0%,#232a44 55%,#2d344f 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:120px;
+  background:linear-gradient(to top,rgba(246,247,251,.9),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,5rem);
+  position:relative;z-index:2;
+}
+.hero .tagline{color:#ffb27a;font-weight:700;letter-spacing:.16em;font-size:.8rem}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.2rem);letter-spacing:.01em;margin:.5rem 0 1rem;color:#fff;
+}
+.hero h1 em{font-style:normal;color:#ff9a53}
+.hero p.lead{color:#c7cde4;font-size:1.06rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.5rem 0 1.6rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:32rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.85rem 1rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#b9c1dc}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 24px 50px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.16)}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-1rem;background:#fff;color:var(--ink);border-radius:14px;
+  padding:.7rem .95rem;display:flex;align-items:center;gap:.6rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;
+}
+.hero-badge i{width:.7rem;height:.7rem;border-radius:50%;background:var(--ok);display:block;box-shadow:0 0 0 4px rgba(31,157,120,.18)}
+
+/* Filter bar */
+.filter-bar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);margin-top:-2.4rem;position:relative;z-index:5;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;font-size:.9rem;font-family:inherit;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(242,107,29,.16)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(22,25,42,.12);border-color:#ffd3b3}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9ecf5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,25,42,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .7rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.price{color:var(--brand-deep);font-weight:800;font-size:.98rem}
+.mini-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .72rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#fff1e8;border-color:#ffc7a3;color:var(--brand-deep)}
+.icon-btn.saved{background:#eaf4ef;border-color:#bfe2d3;color:var(--ok)}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;font-weight:600;
+}
+
+/* Feature strip */
+.feature-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.2rem;border:1px solid var(--line);
+  transition:.22s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .num{font-size:1.6rem;font-weight:800;color:var(--brand);line-height:1}
+.feature h3{font-size:1rem;margin:.6rem 0 .35rem}
+.feature p{font-size:.88rem;margin:0;color:var(--muted)}
+
+/* Process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative;overflow:hidden}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;right:.7rem;top:.3rem;font-size:2.6rem;font-weight:800;color:#f0f2f8;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem;position:relative}
+.step p{font-size:.88rem;margin:0;color:var(--muted);position:relative}
+
+/* Testimonials */
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.story{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem}
+.story .quote{font-size:.94rem;color:var(--ink-2);margin:0 0 .9rem}
+.story .who{display:flex;align-items:center;gap:.7rem}
+.story .who img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover}
+.story .who b{display:block;font-size:.92rem}
+.story .who span{font-size:.8rem;color:var(--muted)}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:460px;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;margin:0;color:var(--muted)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#1c2136,#2b3350);color:#fff;border-radius:22px;
+  padding:clamp(2rem,5vw,3.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#c2c9e1}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;
+  border-radius:12px;padding:.72rem 1rem;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#a9b1cf}
+.cta-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(242,107,29,.22)}
+.form-note{font-size:.8rem;color:#9aa3c2;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#141827;color:#aeb6cf;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#aeb6cf;font-size:.9rem;display:block;padding:.22rem 0;transition:.2s}
+.site-footer a:hover{color:#ff9a53}
+.site-footer p{color:#8b93ad;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#767e97;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1c2136;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(242,107,29,.4);
+  opacity:0;visibility:hidden;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Two column copy block */
+.copy-block{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.copy-block img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;display:grid;gap:.55rem;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;font-weight:800;
+  display:grid;place-items:center;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .cols-3,.cols-4,.feature-strip,.process{grid-template-columns:repeat(2,1fr)}
+  .stories{grid-template-columns:1fr 1fr}
+  .copy-block{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+    box-shadow:0 14px 30px rgba(22,25,42,.1);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.72rem .8rem}
+  .burger{display:flex}
+  .nav-actions .btn-primary{display:none}
+  .site-header{position:sticky}
+  .nav-bar{position:relative}
+  .cols-3,.cols-2,.cols-4,.feature-strip,.process,.stories{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats div{padding:.6rem .7rem}
+  .hero-stats b{font-size:1.1rem}
+  .cta{grid-template-columns:1fr}
+  .filter-bar{margin-top:-1rem;padding:.9rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="csgo真人版 首页">
+      <span class="logo-mark">CS</span>
+      <span>csgo真人版</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#scenes">对战场景</a></li>
+        <li><a href="#experience">体验模式</a></li>
+        <li><a href="#equipment">装备与安全</a></li>
+        <li><a href="#flow">参与流程</a></li>
+        <li><a href="#voices">玩家反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#booking">预约场次</a>
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">REAL TACTICS · LIVE SESSION</span>
+        <h1 id="hero-title">把 <em>csgo真人版</em> 搬进现实，用身体打一场属于你的攻防战</h1>
+        <p class="lead">csgo真人版战术俱乐部专注于线下真人对抗体验：复刻经典爆破点与通道结构，配备专业感应装备与持证教练，从新手教学到战队联赛，让每一次交火都有清晰的规则与真实的临场感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">预约体验场次</a>
+          <a class="btn btn-ghost" href="#scenes">查看对战场景</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>常设对战区块</span></div>
+          <div><b>4.9</b><span>体验者综合评分</span></div>
+          <div><b>18000+</b><span>累计参与人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=900&q=70" alt="csgo真人版场地内，玩家穿戴感应装备在集装箱掩体间进行战术交火" loading="eager" width="900" height="600">
+        <figcaption class="hero-badge"><i></i><span>本周剩余场次：7 场</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="filter-bar reveal" role="search">
+      <div class="chips" id="chips" aria-label="场景标签筛选">
+        <button class="chip active" data-tag="all">全部场景</button>
+        <button class="chip" data-tag="爆破">爆破模式</button>
+        <button class="chip" data-tag="夜战">夜战主题</button>
+        <button class="chip" data-tag="新手">新手上手</button>
+        <button class="chip" data-tag="团队">团队联赛</button>
+      </div>
+      <div class="search-box">
+        <label for="sceneSearch" class="sr-only" style="position:absolute;left:-9999px">搜索场景</label>
+        <input id="sceneSearch" type="search" placeholder="搜索场景、模式或关键词，如“暗夜仓库”" autocomplete="off">
+        <button class="btn btn-ghost" id="searchBtn" type="button">筛选</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="scenes" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">BATTLE ZONES</span>
+        <h2 id="scenes-title">csgo真人版场景库：从经典爆破点到夜战仓库</h2>
+        <p>每一块场地都按真实交战节奏设计，掩体高度、通道宽度与视线距离经过反复测试。玩家在csgo真人版场地内需要判断信息、控制交叉火力，并在倒计时内完成既定目标。</p>
+      </div>
+      <div class="grid cols-3" id="sceneGrid">
+
+        <article class="card reveal" data-tag="爆破" data-key="沙城 爆破点 经典">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1585675100414-add2a2bb2549?auto=format&fit=crop&w=800&q=70" alt="csgo真人版沙城爆破点场景，砖墙掩体与包点标记清晰可见" loading="lazy" width="800" height="500">
+            <span class="card-tag">爆破模式</span>
+          </div>
+          <div class="card-body">
+            <h3>沙城 A 点 · 经典爆破</h3>
+            <p>砖石回廊加集装箱掩体，是csgo真人版最受老玩家欢迎的攻防地图。包点周边设置三处可用作烟雾观察的射击位，适合练习报点与推进节奏。</p>
+            <div class="card-meta">
+              <span class="price">¥199 / 人</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 234</button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="夜战" data-key="暗夜 仓库 夜战 低光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="csgo真人版暗夜仓库场景，低照度灯光下玩家持感应枪巡线" loading="lazy" width="800" height="500">
+            <span class="card-tag">夜战主题</span>
+          </div>
+          <div class="card-body">
+            <h3>暗夜仓库 · 低照度突袭</h3>
+            <p>全场仅保留应急灯与局部补光，队员需要依靠光电指示与队内语音判断方位。csgo真人版夜战场景对听声辨位要求更高，适合想要提升临场反应的队伍。</p>
+            <div class="card-meta">
+              <span class="price">¥259 / 人</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 187</button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="新手" data-key="训练场 新手 教学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1591023103076-01ea8d9c9ca0?auto=format&fit=crop&w=800&q=70" alt="csgo真人版新手训练场，教练正在指导玩家握持感应装备" loading="lazy" width="800" height="500">
+            <span class="card-tag">新手上手</span>
+          </div>
+          <div class="card-body">
+            <h3>新手训练场 · 30 分钟入门</h3>
+            <p>专为零基础体验者准备。教练带领完成持枪姿势、移动射击与掩体利用三项基础训练，再进入小型对抗。csgo真人版第一次来，从这里开始最省心。</p>
+            <div class="card-meta">
+              <span class="price">¥159 / 人</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 412</button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="团队" data-key="联赛 战队 团队">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="csgo真人版周末联赛现场，两支队伍在场地中央完成对抗" loading="lazy" width="800" height="500">
+            <span class="card-tag">团队联赛</span>
+          </div>
+          <div class="card-body">
+            <h3>周末战队联赛 · 5v5</h3>
+            <p>面向固定五人队伍的积分制联赛，采用半场攻防与赛点制。每场比赛由裁判全程记录击杀与残局数据，赛后输出复盘报告，是csgo真人版玩家进阶的常规玩法。</p>
+            <div class="card-meta">
+              <span class="price">¥299 / 人</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 305</button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="爆破" data-key="小镇 中路 狙击">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="csgo真人版小镇中路长廊，长距离视线与窗口掩体构成狙击线" loading="lazy" width="800" height="500">
+            <span class="card-tag">爆破模式</span>
+          </div>
+          <div class="card-body">
+            <h3>小镇中路 · 长枪对决</h3>
+            <p>约 38 米的直线视野配合两侧窗口，是本场地最考验预瞄的区块。csgo真人版玩家常在此练习卡点与架枪，也适合安排双人交叉掩护推进。</p>
+            <div class="card-meta">
+              <span class="price">¥219 / 人</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 156</button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="夜战" data-key="天台 夜 攻防 电梯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=70" alt="csgo真人版天台区块夜间场景，霓虹灯带勾勒出防守路线" loading="lazy" width="800" height="500">
+            <span class="card-tag">夜战主题</span>
+          </div>
+          <div class="card-body">
+            <h3>霓虹天台 · 立体攻防</h3>
+            <p>双层结构加楼梯与升降点位，视野层次丰富。灯光系统会在回合间切换冷暖配色，给csgo真人版夜战带来更强的临场氛围，也让信息判断变得更有挑战。</p>
+            <div class="card-meta">
+              <span class="price">¥269 / 人</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 143</button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="form-note" id="filterHint" style="margin-top:1rem;color:var(--muted)"></p>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">WHY US</span>
+        <h2 id="experience-title">为什么玩家愿意反复回到csgo真人版现场</h2>
+        <p>线下真人对抗的乐趣，一半来自规则，一半来自人。我们把装备、裁判与节奏控制拆成可复制的标准，让每一场csgo真人版体验都稳定可预期。</p>
+      </div>
+      <div class="feature-strip">
+        <div class="feature reveal">
+          <div class="num">01</div>
+          <h3>感应判定公平</h3>
+          <p>头、胸、四肢分区感应，命中即时反馈并同步至裁判终端，csgo真人版对战中不会出现“打没打中”的争议。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="num">02</div>
+          <h3>教练全程带场</h3>
+          <p>持证教练负责安全提示、规则讲解与回合调度，新手也能在csgo真人版场地内快速进入状态。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="num">03</div>
+          <h3>数据化复盘</h3>
+          <p>每场结束后可查看击杀、存活与残局统计，csgo真人版体验不只图个痛快，还能看到自己的成长曲线。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="num">04</div>
+          <h3>可定制主题</h3>
+          <p>生日局、团建赛、战队约训与拍摄需求均可定制，csgo真人版场地提供灯光、场景与场记支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipment" aria-labelledby="equipment-title">
+    <div class="wrap copy-block">
+      <div class="reveal">
+        <span class="eyebrow" style="display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand-deep);background:var(--brand-soft);padding:.28em .9em;border-radius:999px;font-weight:700">EQUIPMENT &amp; SAFETY</span>
+        <h2 id="equipment-title" style="margin-top:.8rem">装备与安全：csgo真人版的第一道底线</h2>
+        <p>体验再刺激，也不能牺牲安全。我们使用的感应发射器采用低压气动结构，弹丸软质且限速，护目、护面与防护背心在入场前逐一检查。每块csgo真人版场地都配置安全员与急救点位，回合间强制清枪确认。</p>
+        <p>装备每日清洁消杀，感应背心与头戴设备定检更换；场地地面定期防滑处理，所有攀爬点位都有护栏与防坠措施。观众席与体验区完全隔离，亲友可以安心观赛。</p>
+        <ul class="checklist">
+          <li>入场前统一安全讲解与装备穿戴说明</li>
+          <li>每回合结束执行清枪与举手确认流程</li>
+          <li>全场监控覆盖，安全员 30 秒内可达任意点位</li>
+          <li>医疗箱、应急通道与疏散指示保持畅通</li>
+          <li>未成年体验者由监护人签署确认后方可参与</li>
+        </ul>
+      </div>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=800&q=70" alt="csgo真人版装备区，工作人员正在检查感应背心与护目镜" loading="lazy" width="800" height="560">
+        <figcaption style="font-size:.82rem;color:var(--muted);margin-top:.6rem">装备区每日巡检，护具按批次记录检查状态。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="flow" aria-labelledby="flow-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">HOW IT WORKS</span>
+        <h2 id="flow-title">四步参与csgo真人版体验</h2>
+        <p>从线上预约到赛后复盘，全流程不超过十分钟即可完成准备。第一次来的玩家建议提前 20 分钟到场，留出装备穿戴与热身时间。</p>
+      </div>
+      <div class="process">
+        <div class="step reveal">
+          <h3>选择场景与场次</h3>
+          <p>按人数与经验选择csgo真人版场景，确认时段后完成线上预约，系统会发送入场指引。</p>
+        </div>
+        <div class="step reveal">
+          <h3>到场签到与讲解</h3>
+          <p>前台核验信息，领取感应装备，教练进行 8 分钟规则与手势教学，确保全队理解口令。</p>
+        </div>
+        <div class="step reveal">
+          <h3>热身与正式对抗</h3>
+          <p>先进行短回合热身适应csgo真人版节奏，再进入正赛，裁判实时记录比分与回合结果。</p>
+        </div>
+        <div class="step reveal">
+          <h3>复盘与合影留念</h3>
+          <p>赛后查看个人数据报告，可选择加时场或合影环节，把csgo真人版的瞬间带回朋友圈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">PLAYER VOICES</span>
+        <h2 id="voices-title">来自csgo真人版玩家的真实反馈</h2>
+        <p>他们中有人第一次接触真人对抗，也有人已连续两个月参加战队联赛。不同的起点，共同的评价是“规则清楚、氛围够热”。</p>
+      </div>
+      <div class="stories">
+        <article class="story reveal">
+          <p class="quote">“平时在屏幕里打了几千小时的爆破图，第一次走进csgo真人版的沙城A点，报点、架枪、封烟全靠喊，紧张到心脏狂跳。教练带的节奏很稳，第一小时就上手了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="参与csgo真人版沙城爆破点体验的玩家林同学头像" loading="lazy" width="120" height="120">
+            <div><b>林昊 · 大学生</b><span>沙城爆破点体验</span></div>
+          </div>
+        </article>
+        <article class="story reveal">
+          <p class="quote">“我们公司团建包了下夜战仓库场，平时不熟的同事打完两回合就开始互相掩护。csgo真人版的低光场景真的很上头，裁判还会把击杀数据整理成小榜单发群里。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="组织csgo真人版团建活动的职场玩家周女士头像" loading="lazy" width="120" height="120">
+            <div><b>周宜 · 产品经理</b><span>暗夜仓库团建局</span></div>
+          </div>
+        </article>
+        <article class="story reveal">
+          <p class="quote">“打五人联赛之后，我们队的默契明显涨了。csgo真人版的长枪对决区块特别练预瞄，把在电脑前养成的习惯纠正了不少。现在每周六准时来，已经是固定节目。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=70" alt="参加csgo真人版战队联赛的玩家陈先生头像" loading="lazy" width="120" height="120">
+            <div><b>陈默 · 战队队长</b><span>周末 5v5 联赛</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于csgo真人版的常见问题</h2>
+        <p>预约前先看这里，能解决大部分流程与安全方面的疑问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有射击基础，能参加csgo真人版吗？</button>
+          <div class="faq-a"><p>可以。所有场次开场都有基础教学，内容包含持械姿势、移动与掩体利用。新手训练场更会安排 30 分钟专项引导，零基础玩家通常在第二回合就能适应csgo真人版节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一场体验大概需要多长时间？</button>
+          <div class="faq-a"><p>标准场次约 90 分钟，包含讲解、热身与正式对抗；夜战主题场次约 120 分钟。若选择战队联赛，按比赛局数计算，通常为 2 至 3 小时，具体以预约确认单为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要自备装备或服装吗？</button>
+          <div class="faq-a"><p>不需要。感应发射器、背心、护目与防护装备均由场地提供并统一消杀。建议穿着长袖长裤与运动鞋，避免携带尖锐饰物。csgo真人版场内有更衣区与储物柜可供使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">未成年人可以参加吗？</button>
+          <div class="faq-a"><p>14 周岁及以上可参加普通场次，须由监护人签署知情同意并陪同到场。夜战主题与联赛场次建议 16 周岁以上参与。安全讲解环节未成年人须全程在场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">雨天或临时改期怎么处理？</button>
+          <div class="faq-a"><p>室内场景不受天气影响；天台等半开放区块遇极端天气会调整至室内同类场景。开赛前 24 小时可免费改期一次，csgo真人版场次紧张时可优先顺延至下一周同时间段。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking" aria-labelledby="booking-title">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 id="booking-title">现在预约你的csgo真人版场次</h2>
+          <p>留下联系方式与意向场景，顾问会在 30 分钟内回电确认档期、人数与配置。团队预约可申请专属教练与独立场次。</p>
+          <p style="margin-bottom:0"><a href="#scenes" style="color:#ff9a53;font-weight:700;text-decoration:underline">返回场景库重新挑选 ›</a></p>
+        </div>
+        <form class="cta-form" id="bookingForm" novalidate>
+          <label for="bfName" style="position:absolute;left:-9999px">称呼</label>
+          <input id="bfName" type="text" placeholder="您的称呼" autocomplete="name" required>
+          <label for="bfPhone" style="position:absolute;left:-9999px">手机号</label>
+          <input id="bfPhone" type="tel" placeholder="手机号（用于确认场次）" autocomplete="tel" required>
+          <label for="bfScene" style="position:absolute;left:-9999px">意向场景</label>
+          <input id="bfScene" type="text" placeholder="意向场景，如：沙城A点 / 暗夜仓库">
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <span class="form-note" id="bookingNote" role="status"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>csgo真人版战术俱乐部</h3>
+        <p>专注线下真人战术对抗体验，提供爆破模式、夜战主题、新手训练与战队联赛等完整玩法。以安全、公平与临场感为核心，让每一位玩家都能在csgo真人版场地中找到自己的位置。</p>
+      </div>
+      <div>
+        <h3>玩法导航</h3>
+        <a href="#scenes">对战场景库</a>
+        <a href="#experience">体验亮点</a>
+        <a href="#equipment">装备与安全</a>
+        <a href="#flow">参与流程</a>
+      </div>
+      <div>
+        <h3>玩家服务</h3>
+        <a href="#voices">玩家反馈</a>
+        <a href="#faq">常见问题</a>
+        <a href="#booking">场次预约</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h3>联系与到访</h3>
+        <p>地址：上海虹桥战术运动中心 B2<br>电话：400-820-1947<br>时间：周二至周日 10:00–23:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 csgo真人版战术俱乐部 · 保留所有权利</span>
+      <span>真人射击体验 · 战术训练 · 团队对抗</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索前端过滤
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#sceneGrid .card');
+  var searchInput = document.getElementById('sceneSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterHint = document.getElementById('filterHint');
+  var currentTag = 'all';
+  var currentKey = '';
+
+  function applyFilter(){
+    var count = 0;
+    cards.forEach(function(card){
+      var tagMatch = currentTag === 'all' || card.dataset.tag === currentTag;
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var keyMatch = currentKey === '' || key.indexOf(currentKey.toLowerCase()) > -1;
+      var show = tagMatch && keyMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    var old = document.querySelector('#sceneGrid .empty-hint');
+    if(old) old.remove();
+    if(count === 0){
+      var hint = document.createElement('div');
+      hint.className = 'empty-hint';
+      hint.textContent = '没有找到匹配的csgo真人版场景，试试其他关键词或切换标签。';
+      document.getElementById('sceneGrid').appendChild(hint);
+      filterHint.textContent = '';
+    } else {
+      filterHint.textContent = '当前显示 ' + count + ' 个csgo真人版场景' + (currentTag === 'all' ? '' : '（标签：' + currentTag + '）') + (currentKey ? '，关键词：' + currentKey : '');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  function doSearch(){
+    currentKey = searchInput.value.trim();
+    if(currentKey !== ''){
+      currentTag = 'all';
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      document.querySelector('.chip[data-tag="all"]').classList.add('active');
+    }
+    applyFilter();
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){ if(searchInput.value.trim() === ''){ doSearch(); } });
+
+  // 点赞与收藏
+  document.getElementById('sceneGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = parseInt(btn.textContent.replace(/[^\d]/g,''), 10) || 0;
+      var next = liked ? num + 1 : num - 1;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + next;
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    } else if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入我的收藏' : '已取消收藏');
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); i.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 预约表单
+  var form = document.getElementById('bookingForm');
+  var note = document.getElementById('bookingNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bfName').value.trim();
+    var phone = document.getElementById('bfPhone').value.trim();
+    var scene = document.getElementById('bfScene').value.trim();
+    if(!name){ note.textContent = '请填写您的称呼'; note.style.color = '#ff9a53'; return; }
+    if(!/^1\d{10}$/.test(phone)){ note.textContent = '请填写正确的 11 位手机号'; note.style.color = '#ff9a53'; return; }
+    note.textContent = '预约信息已提交，顾问将尽快联系您' + (scene ? '（意向：' + scene + '）' : '');
+    note.style.color = '#7ce0b6';
+    toast('提交成功，稍后与您确认场次');
+    form.reset();
+  });
+
+  // 回到顶部 + 导航高亮
+  var toTop = document.getElementById('toTop');
+  var sections = document.querySelectorAll('section[id]');
+  var links = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    var pos = window.scrollY + 140;
+    var currentId = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) currentId = s.id; });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  }, { passive:true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+
+  // 滚动显现动效
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.12 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
